@@ -1,0 +1,27 @@
+{
+  "name": "ネンピョウナラベ｜歴史の年表クイズ",
+  "short_name": "ネンピョウナラベ",
+  "description": "日本の歴史のできごと約100枚（年・時代・世紀・人物・ひとこと）入り。「並べかえ」はカードをドラッグして古い順に、答えあわせで正しい位置と年号を表示。「年号クイズ」（4択）「どの時代？」「何世紀？」「どっちが先？」。時代・テーマでしぼり、ま",
+  "id": "/nenpyou-narabe/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b45309",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
